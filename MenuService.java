@@ -33,7 +33,7 @@ public class MenuService {
         return result;
     }
 
-    public boolean isAvailable(int stock, int currentHour) {
-        return stock > 0;
+  public boolean isAvailable(int stock, int currentHour) {
+        return stock > 0 && currentHour >= 9 && currentHour <= 16;
     }
 }
