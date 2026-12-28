@@ -1,4 +1,4 @@
-import java.math.BigDecimal;
+﻿import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -32,11 +32,8 @@ public class MenuService {
         }
         return result;
     }
-  HEAD
- public boolean isAvailable(int stock, int currentHour) {
-        return stock > 0 && currentHour >= 8 && currentHour <= 17;
 
-public boolean isAvailable(int stock, int currentHour) {
+    public boolean isAvailable(int stock, int currentHour) {
         return stock > 0 && currentHour >= 8 && currentHour <= 17;
     }
 }

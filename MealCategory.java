@@ -1,4 +1,6 @@
-
-public enum MealCategory {
+﻿public enum MealCategory {
+    SOUP,
+    SALAD,
+    DRINK,
     OTHER
 }
